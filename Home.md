@@ -1,5 +1,7 @@
 以下为第一色最新地址（我们将会不定时更新最新域名）
 
+如有问题请联系站长邮箱:diyise01@gmail.com
+
 # oneq.live
 # onew.live
 # oneee.live
